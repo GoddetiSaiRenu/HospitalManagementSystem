@@ -1,0 +1,69 @@
+##############
+# .NET ignores
+##############
+
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+
+# Configuration
+appsettings.Development.json
+appsettings.Local.json
+
+##############
+# Angular ignores
+##############
+
+# Angular build output
+dist/
+out-tsc/
+tmp/
+temp/
+
+# Node modules
+node_modules/
+
+# Angular cache
+.angular/
+
+##############
+# IDE ignores
+##############
+
+# VS Code
+.vscode/
+
+# JetBrains / Rider
+.idea/
+*.iml
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+####################
+# Environment files
+####################
+
+.env
+.env.local
+.env.development
+.env.production# gitignore file 
